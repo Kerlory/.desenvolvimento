@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lixeira Automatizada</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Cabeçalho -->
+    <header>
+        <div class="logo">
+            <!-- Ícone da lixeira -->
+            <img src="logo.png" alt="Logo da Lixeira" class="logo-img">
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#inicio" class="ativo">INÍCIO</a></li>
+                <li><a href="#sobre">SOBRE</a></li>
+                <li><a href="#beneficios">BENEFÍCIOS</a></li>
+                <li><a href="#galeria">GALERIA</a></li>
+                <li><a href="#contato">CONTATO</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Seção Início -->
+    <section id="inicio" class="secao inicio">
+        <div class="conteudo">
+            <h1>INOVAÇÃO E SUSTENTABILIDADE</h1>
+            <p class="subtitulo">A lixeira que une higiene, praticidade e tecnologia</p>
+            <button onclick="rolarPara('sobre')">Saiba Mais</button>
+        </div>
+    </section>
+
+    <!-- Seção Sobre -->
+    <section id="sobre" class="secao sobre">
+        <h2>Sobre a Lixeira</h2>
+        <div class="conteudo-sobre">
+            <div class="texto">
+                <p>
+                    A lixeira foi desenvolvida a partir de resíduos eletrônicos não prejudiciais à saúde como teclas e
+                    papelão.
+                    Para sua automatização, foi necessário o uso de Arduino, que foi programado na linguagem C++ na
+                    plataforma TinkerCad.
+                    Um motor servo foi integrado à tampa para levantá-la, e um sensor ultrassônico identifica quando uma
+                    pessoa aproxima
+                    a mão à lixeira, enviando um comando para o motor abri-la. Após 5 segundos, a tampa se fecha
+                    automaticamente.
+                </p>
+            </div>
+
+            <div class="imagens">
+                <div class="item">
+                    <img src="Sensor.png" alt="Sensor ultrassônico">
+                    <p><strong>SENSOR ULTRASSÔNICO →</strong></p>
+                </div>
+
+                <div class="item">
+                    <img src="Arduino.png" alt="Arduino UNO">
+                    <p><strong>ARDUINO UNO →</strong></p>
+                </div>
+
+                <div class="item">
+                    <img src="Motor.png" alt="Motor servo">
+                    <p><strong>MOTOR SERVO →</strong></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Seção Benefícios -->
+    <section id="beneficios" class="secao beneficios">
+        <h2>Benefícios</h2>
+        <div class="lista-beneficios">
+            <div class="item">
+                <h3>Higiene e Saúde</h3>
+                <p>Como a lixeira é automatizada, não é necessário ter contato com a mesma, o que previne a proliferação
+                    de bactérias e contaminações.</p>
+            </div>
+
+            <div class="item">
+                <h3>Praticidade</h3>
+                <p>A lixeira é fácil de usar: basta produzir um som próximo e automaticamente sua tampa se abre por 5
+                    segundos.</p>
+            </div>
+
+            <div class="item">
+                <h3>Sustentabilidade</h3>
+                <p>Partes da lixeira foram feitas com reaproveitamento de materiais sólidos e eletrônicos, contribuindo
+                    assim com o meio ambiente.</p>
+            </div>
+
+            <div class="item">
+                <h3>Conscientização</h3>
+                <p>O projeto busca incentivar o descarte correto de resíduos e o uso consciente da tecnologia em prol da
+                    higiene e sustentabilidade.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Galeria -->
+    <section id="galeria" class="secao galeria">
+        <h2>Galeria</h2>
+        <div class="imagens-galeria">
+            <div class="foto">
+                <img src="imagem-lixeira.jpg" alt="Protótipo da lixeira imagem 1">
+            </div>
+            <div class="video">
+                <video controls>
+                    <source src="vídeo-lixeira.mp4" type="video/mp4">
+                </video>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Contato -->
+    <section id="contato" class="secao contato">
+        <h2>Dúvidas e Sugestões</h2>
+        <form>
+            <input type="text" placeholder="Seu nome" required>
+            <input type="email" placeholder="Seu e-mail" required>
+            <textarea placeholder="Digite sua mensagem" rows="4" required></textarea>
+            <button type="submit">Enviar</button>
+        </form>
+    </section>
+
+    <footer class="footer">
+        <p>© 2025 – Desenvolvido por Kerlon, Ashlley e Franciele</p>
+    </footer>
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
